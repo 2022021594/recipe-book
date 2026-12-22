@@ -105,7 +105,8 @@ export async function createStore(
 
     cook: (dishId: string) =>
       enqueue(async () => {
-        if (!canOpen(dishId)) return;
+        // 되돌리기 버튼이 떠 있는 동안의 같은 요리는 두 번 누른 것으로 본다.
+        if (!canOpen(dishId) || state.lastCook?.dishId === dishId) return;
         const before = recordOf(dishId);
         const unlockedIds = await commit([domain.cook(before, now())]);
         set({ lastCook: { dishId, before, unlockedIds } });
@@ -117,14 +118,17 @@ export async function createStore(
         if (!last) return;
         const changed = new Map<string, Progress>();
         changed.set(last.dishId, domain.uncook(recordOf(last.dishId), last.before));
+        // 그 사이에 열어 본 요리는 계속 열어 둔다.
         for (const id of last.unlockedIds) {
-          changed.set(id, { ...(changed.get(id) ?? recordOf(id)), unlockedAt: undefined });
+          const record = recordOf(id);
+          if (!record.seenAt) changed.set(id, { ...record, unlockedAt: undefined });
         }
         await commit([...changed.values()]);
         set({ lastCook: null });
       }),
 
     dismissUndo: () => set({ lastCook: null }),
+    dismissError: () => set({ saveFailed: false }),
 
     setCanCook: (dishId: string, canCook: boolean) =>
       enqueue(async () => {

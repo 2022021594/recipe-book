@@ -63,5 +63,11 @@
   "resetTitle": "記録をすべて削除しますか？",
   "resetMessage": "削除した記録は元に戻せません。",
   "resetConfirm": "削除",
-  "version": "バージョン {version}"
+  "version": "バージョン {version}",
+  "close": "閉じる",
+  "allergen.peanut": "落花生",
+  "allergen.buckwheat": "そば",
+  "allergen.pork": "豚肉",
+  "allergen.chicken": "鶏肉",
+  "allergen.beef": "牛肉"
 }

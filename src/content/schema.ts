@@ -12,6 +12,11 @@ export const ALLERGENS = [
   'fish',
   'nuts',
   'sesame',
+  'peanut',
+  'buckwheat',
+  'pork',
+  'chicken',
+  'beef',
 ] as const;
 
 const i18n = z.strictObject({

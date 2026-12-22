@@ -11,7 +11,7 @@ const light = {
   primary: '#B4451F',
   onPrimary: '#FFFFFF',
   warning: '#FFF0C2',
-  status: { locked: '#8A827A', unknown: '#5B6C8F', seen: '#A45A00', cooked: '#2E7D47', canCook: '#7A3FB5' },
+  status: { locked: '#6B645D', unknown: '#5B6C8F', seen: '#A45A00', cooked: '#2E7D47', canCook: '#7A3FB5' },
 };
 
 const dark: typeof light = {

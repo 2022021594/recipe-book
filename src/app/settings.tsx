@@ -19,7 +19,7 @@ export default function SettingsScreen() {
 
   return (
     <ScrollView contentContainerStyle={styles.content}>
-      <Text style={heading}>{t('language')}</Text>
+      <Text accessibilityRole="header" style={heading}>{t('language')}</Text>
       <Segmented<Language | 'system'>
         options={[
           { value: 'system', label: t('language.system') },
@@ -29,7 +29,7 @@ export default function SettingsScreen() {
         value={state.language ?? 'system'}
         onChange={(value) => store.setLanguage(value === 'system' ? null : value)}
       />
-      <Text style={heading}>{t('safety')}</Text>
+      <Text accessibilityRole="header" style={heading}>{t('safety')}</Text>
       <Text style={[styles.body, { color: colors.text }]}>{t('safetyBody')}</Text>
       <Button variant="secondary" label={t('reset')} onPress={confirmReset} />
       <Text style={{ color: colors.muted }}>

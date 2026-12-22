@@ -60,6 +60,7 @@ test('만들었어요를 되돌리면 그때 열린 요리도 다시 잠긴다',
 test('이미 해본 요리를 또 만들고 되돌려도 해금은 유지된다', async () => {
   const { store, unlocked } = await open();
   await store.cook('kr-bap');
+  store.dismissUndo();
   await store.cook('kr-bap');
   await store.undoCook();
   expect(store.getState().progress.get('kr-bap')?.cookedCount).toBe(1);
@@ -87,10 +88,19 @@ test('업데이트로 requires가 바뀌어도 이미 열린 요리는 잠기지
   expect(isUnlocked(changed.find((d) => d.id === 'kr-doenjang-guk')!, store.getState().progress)).toBe(true);
 });
 
-test('연달아 호출해도 횟수를 잃지 않는다', async () => {
+test('되돌려도 그 사이에 열어 본 요리는 잠기지 않는다', async () => {
+  const { store, unlocked } = await open();
+  await store.cook('kr-bap');
+  await store.markSeen('kr-kimchi-bokkeumbap');
+  await store.undoCook();
+  expect(unlocked('kr-kimchi-bokkeumbap')).toBe(true);
+});
+
+test('두 번 눌러도 한 번만 기록하고 새로 열린 요리를 잃지 않는다', async () => {
   const { store } = await open();
   await Promise.all([store.cook('kr-bap'), store.cook('kr-bap'), store.markSeen('kr-bap')]);
-  expect(store.getState().progress.get('kr-bap')).toMatchObject({ cookedCount: 2, seenAt: expect.any(String) });
+  expect(store.getState().progress.get('kr-bap')).toMatchObject({ cookedCount: 1, seenAt: expect.any(String) });
+  expect(store.getState().lastCook?.unlockedIds).toEqual(['kr-kimchi-bokkeumbap']);
 });
 
 test('저장에 실패하면 화면 상태를 바꾸지 않고 알린다', async () => {
