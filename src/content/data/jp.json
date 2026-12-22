@@ -1,0 +1,517 @@
+[
+  {
+    "id": "jp-gohan",
+    "country": "jp",
+    "category": "jp-gohan",
+    "name": {
+      "ko": "흰쌀밥 짓기",
+      "ja": "ご飯の炊き方",
+      "native": "ご飯",
+      "romanized": "gohan"
+    },
+    "difficulty": 1,
+    "requires": [],
+    "timeMinutes": 60,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": {
+          "ko": "일본쌀(자포니카)"
+        },
+        "amount": 2,
+        "unit": "合"
+      },
+      {
+        "name": {
+          "ko": "물"
+        },
+        "amount": 400,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      {
+        "text": {
+          "ko": "쌀에 물을 붓고 가볍게 저은 뒤 첫 물을 바로 버려요."
+        }
+      },
+      {
+        "text": {
+          "ko": "손끝으로 살살 저어 씻고 헹구기를 2~3번 해요."
+        }
+      },
+      {
+        "text": {
+          "ko": "체에 밭쳐 물기를 뺀 뒤 분량의 물에 30분 이상 불려요."
+        }
+      },
+      {
+        "text": {
+          "ko": "두꺼운 냄비에 뚜껑을 덮고 중간 불로 끓여요."
+        }
+      },
+      {
+        "text": {
+          "ko": "끓으면 약한 불에서 12분, 불을 끄고 10분 뜸 들여요."
+        }
+      },
+      {
+        "text": {
+          "ko": "주걱을 세워 자르듯이 섞어 김을 날려요."
+        }
+      }
+    ],
+    "tips": [
+      {
+        "ko": "1合은 180ml예요."
+      }
+    ],
+    "allergens": [],
+    "sources": [],
+    "reviewed": false
+  },
+  {
+    "id": "jp-oyakodon",
+    "country": "jp",
+    "category": "jp-gohan",
+    "name": {
+      "ko": "오야코동",
+      "ja": "親子丼",
+      "native": "親子丼",
+      "romanized": "oyakodon"
+    },
+    "difficulty": 2,
+    "requires": [
+      "jp-gohan"
+    ],
+    "timeMinutes": 25,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": {
+          "ko": "밥"
+        },
+        "amount": 2,
+        "unit": "공기"
+      },
+      {
+        "name": {
+          "ko": "닭다리살"
+        },
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ko": "양파"
+        },
+        "amount": 0.5,
+        "unit": "개"
+      },
+      {
+        "name": {
+          "ko": "달걀"
+        },
+        "amount": 3,
+        "unit": "개"
+      },
+      {
+        "name": {
+          "ko": "다시 국물"
+        },
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ko": "간장"
+        },
+        "amount": 2,
+        "unit": "큰술"
+      },
+      {
+        "name": {
+          "ko": "미림"
+        },
+        "amount": 2,
+        "unit": "큰술"
+      },
+      {
+        "name": {
+          "ko": "설탕"
+        },
+        "amount": 1,
+        "unit": "작은술"
+      }
+    ],
+    "steps": [
+      {
+        "text": {
+          "ko": "닭고기는 한입 크기로, 양파는 얇게 썰어요."
+        }
+      },
+      {
+        "text": {
+          "ko": "작은 팬에 다시, 간장, 미림, 설탕을 넣고 끓여요."
+        }
+      },
+      {
+        "text": {
+          "ko": "양파를 넣고 2분, 닭고기를 넣고 속까지 익도록 5~6분 끓여요."
+        }
+      },
+      {
+        "text": {
+          "ko": "풀어 둔 달걀의 2/3를 둘러 붓고 뚜껑을 덮어 1분 익혀요."
+        }
+      },
+      {
+        "text": {
+          "ko": "남은 달걀을 붓고 뚜껑을 덮어 달걀이 흐르지 않을 때까지 익혀요."
+        }
+      },
+      {
+        "text": {
+          "ko": "밥 위에 미끄러뜨리듯 올려요."
+        }
+      }
+    ],
+    "tips": [
+      {
+        "ko": "달걀은 살짝만 섞어야 부드러워요."
+      },
+      {
+        "ko": "어린이, 임신부, 어르신이 먹을 때는 달걀을 완전히 익혀요."
+      }
+    ],
+    "allergens": [
+      "egg",
+      "soy",
+      "wheat",
+      "fish"
+    ],
+    "sources": [],
+    "reviewed": false
+  },
+  {
+    "id": "jp-misoshiru",
+    "country": "jp",
+    "category": "jp-shiru",
+    "name": {
+      "ko": "된장국(미소시루)",
+      "ja": "味噌汁",
+      "native": "味噌汁",
+      "romanized": "misoshiru"
+    },
+    "difficulty": 1,
+    "requires": [],
+    "timeMinutes": 15,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": {
+          "ko": "다시 국물"
+        },
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ko": "미소"
+        },
+        "amount": 2,
+        "unit": "큰술"
+      },
+      {
+        "name": {
+          "ko": "두부"
+        },
+        "amount": 0.5,
+        "unit": "모"
+      },
+      {
+        "name": {
+          "ko": "말린 미역"
+        },
+        "amount": 1,
+        "unit": "작은술"
+      },
+      {
+        "name": {
+          "ko": "쪽파"
+        },
+        "amount": 1,
+        "unit": "줄기",
+        "optional": true
+      }
+    ],
+    "steps": [
+      {
+        "text": {
+          "ko": "냄비에 다시 국물을 데워요."
+        }
+      },
+      {
+        "text": {
+          "ko": "깍둑 썬 두부와 미역을 넣고 2분 끓여요."
+        }
+      },
+      {
+        "text": {
+          "ko": "약한 불로 줄이고 미소를 국자에 덜어 국물로 풀어 넣어요."
+        }
+      },
+      {
+        "text": {
+          "ko": "끓어오르기 직전에 불을 끄고 쪽파를 올려요."
+        }
+      }
+    ],
+    "tips": [
+      {
+        "ko": "미소를 넣은 뒤 팔팔 끓이면 향이 날아가요."
+      },
+      {
+        "ko": "밀이나 보리가 든 미소도 있으니 라벨을 확인해요."
+      }
+    ],
+    "allergens": [
+      "soy",
+      "fish"
+    ],
+    "sources": [],
+    "reviewed": false
+  },
+  {
+    "id": "jp-tonjiru",
+    "country": "jp",
+    "category": "jp-shiru",
+    "name": {
+      "ko": "돼지고기 된장국(돈지루)",
+      "ja": "豚汁",
+      "native": "豚汁",
+      "romanized": "tonjiru"
+    },
+    "difficulty": 2,
+    "requires": [
+      "jp-misoshiru"
+    ],
+    "timeMinutes": 40,
+    "servings": 3,
+    "ingredients": [
+      {
+        "name": {
+          "ko": "얇게 썬 돼지고기"
+        },
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ko": "무"
+        },
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ko": "당근"
+        },
+        "amount": 0.5,
+        "unit": "개"
+      },
+      {
+        "name": {
+          "ko": "우엉"
+        },
+        "amount": 0.3,
+        "unit": "대",
+        "optional": true
+      },
+      {
+        "name": {
+          "ko": "곤약"
+        },
+        "amount": 100,
+        "unit": "g",
+        "optional": true
+      },
+      {
+        "name": {
+          "ko": "대파"
+        },
+        "amount": 0.5,
+        "unit": "대"
+      },
+      {
+        "name": {
+          "ko": "다시 국물"
+        },
+        "amount": 800,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ko": "미소"
+        },
+        "amount": 3,
+        "unit": "큰술"
+      },
+      {
+        "name": {
+          "ko": "참기름"
+        },
+        "amount": 1,
+        "unit": "큰술"
+      }
+    ],
+    "steps": [
+      {
+        "text": {
+          "ko": "무와 당근은 얇게, 우엉은 어슷하게 썰고 곤약은 뜯어서 한 번 데쳐요."
+        }
+      },
+      {
+        "text": {
+          "ko": "냄비에 참기름을 두르고 돼지고기를 색이 변할 때까지 볶아요."
+        }
+      },
+      {
+        "text": {
+          "ko": "채소와 곤약을 넣고 2분 볶아요."
+        }
+      },
+      {
+        "text": {
+          "ko": "다시 국물을 붓고 거품을 걷으며 15분 끓여요."
+        }
+      },
+      {
+        "text": {
+          "ko": "미소 절반을 풀고 5분 끓여요."
+        }
+      },
+      {
+        "text": {
+          "ko": "남은 미소와 대파를 넣고 끓기 직전에 불을 꺼요."
+        }
+      }
+    ],
+    "tips": [
+      {
+        "ko": "하루 지나 데워도 맛있어요. 남으면 식혀서 냉장 보관해요."
+      }
+    ],
+    "allergens": [
+      "soy",
+      "fish",
+      "sesame"
+    ],
+    "sources": [],
+    "reviewed": false
+  },
+  {
+    "id": "jp-ohitashi",
+    "country": "jp",
+    "category": "jp-aemono",
+    "name": {
+      "ko": "시금치 오히타시",
+      "ja": "ほうれん草のお浸し",
+      "native": "ほうれん草のお浸し",
+      "romanized": "hourensou no ohitashi"
+    },
+    "difficulty": 1,
+    "requires": [],
+    "timeMinutes": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": {
+          "ko": "시금치"
+        },
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ko": "다시 국물"
+        },
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ko": "간장"
+        },
+        "amount": 1,
+        "unit": "큰술"
+      },
+      {
+        "name": {
+          "ko": "미림"
+        },
+        "amount": 1,
+        "unit": "작은술"
+      },
+      {
+        "name": {
+          "ko": "가다랑어포"
+        },
+        "amount": 1,
+        "unit": "줌",
+        "optional": true
+      },
+      {
+        "name": {
+          "ko": "소금"
+        },
+        "amount": 1,
+        "unit": "작은술"
+      }
+    ],
+    "steps": [
+      {
+        "text": {
+          "ko": "시금치는 여러 번 씻어 흙을 없애요."
+        }
+      },
+      {
+        "text": {
+          "ko": "끓는 소금물에 줄기부터 넣어 30초~1분 데쳐요."
+        }
+      },
+      {
+        "text": {
+          "ko": "찬물에 헹구고 물기를 짜요."
+        }
+      },
+      {
+        "text": {
+          "ko": "다시, 간장, 미림을 섞어 한 번 끓여 식혀요."
+        }
+      },
+      {
+        "text": {
+          "ko": "4cm로 썬 시금치를 국물에 10분 담가요."
+        }
+      },
+      {
+        "text": {
+          "ko": "그릇에 담고 가다랑어포를 올려요."
+        }
+      }
+    ],
+    "tips": [
+      {
+        "ko": "미림은 한 번 끓이면 알코올 향이 날아가요."
+      }
+    ],
+    "allergens": [
+      "soy",
+      "wheat",
+      "fish"
+    ],
+    "sources": [],
+    "reviewed": false
+  }
+]

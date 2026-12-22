@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "요리 도전과제",
+    "slug": "recipe-book",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "recipebook",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["ios"],
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleAllowMixedLocalizations": true
+      }
+    },
+    "plugins": ["expo-router", "expo-localization", "expo-sqlite", "expo-font", ["expo-splash-screen", { "backgroundColor": "#FFF8EF" }]],
+    "experiments": { "typedRoutes": true, "reactCompiler": true }
+  }
+}

@@ -1,0 +1,519 @@
+[
+  {
+    "id": "kr-bap",
+    "country": "kr",
+    "category": "kr-bap",
+    "name": {
+      "ko": "밥 짓기",
+      "ja": "ご飯の炊き方（韓国）",
+      "native": "밥",
+      "romanized": "bap"
+    },
+    "difficulty": 1,
+    "requires": [],
+    "timeMinutes": 50,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": {
+          "ko": "쌀"
+        },
+        "amount": 1.5,
+        "unit": "컵"
+      },
+      {
+        "name": {
+          "ko": "물"
+        },
+        "amount": 1.8,
+        "unit": "컵"
+      }
+    ],
+    "steps": [
+      {
+        "text": {
+          "ko": "쌀에 물을 넉넉히 붓고 가볍게 저어 첫 물은 바로 버려요. 두세 번 더 씻어요."
+        }
+      },
+      {
+        "text": {
+          "ko": "씻은 쌀에 분량의 물을 붓고 30분 불려요."
+        }
+      },
+      {
+        "text": {
+          "ko": "두꺼운 냄비에 뚜껑을 덮고 센 불로 끓여요."
+        }
+      },
+      {
+        "text": {
+          "ko": "끓어오르면 약한 불로 줄여 12~15분 더 익혀요."
+        }
+      },
+      {
+        "text": {
+          "ko": "불을 끄고 뚜껑을 연 적 없이 10분 뜸 들인 뒤 주걱으로 살살 섞어요."
+        }
+      }
+    ],
+    "tips": [
+      {
+        "ko": "전기밥솥을 쓰면 씻고 불린 뒤 눈금에 맞춰 취사하면 돼요."
+      },
+      {
+        "ko": "햅쌀은 물을 조금 적게 잡아요."
+      }
+    ],
+    "allergens": [],
+    "sources": [],
+    "reviewed": false
+  },
+  {
+    "id": "kr-kimchi-bokkeumbap",
+    "country": "kr",
+    "category": "kr-bap",
+    "name": {
+      "ko": "김치볶음밥",
+      "ja": "キムチチャーハン",
+      "native": "김치볶음밥",
+      "romanized": "kimchi-bokkeumbap"
+    },
+    "difficulty": 2,
+    "requires": [
+      "kr-bap"
+    ],
+    "timeMinutes": 20,
+    "servings": 1,
+    "ingredients": [
+      {
+        "name": {
+          "ko": "밥"
+        },
+        "amount": 1,
+        "unit": "공기"
+      },
+      {
+        "name": {
+          "ko": "잘 익은 김치"
+        },
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ko": "대파"
+        },
+        "amount": 0.3,
+        "unit": "대"
+      },
+      {
+        "name": {
+          "ko": "식용유"
+        },
+        "amount": 1,
+        "unit": "큰술"
+      },
+      {
+        "name": {
+          "ko": "간장"
+        },
+        "amount": 1,
+        "unit": "작은술"
+      },
+      {
+        "name": {
+          "ko": "고춧가루"
+        },
+        "amount": 0.5,
+        "unit": "작은술",
+        "optional": true
+      },
+      {
+        "name": {
+          "ko": "참기름"
+        },
+        "amount": 1,
+        "unit": "작은술"
+      }
+    ],
+    "steps": [
+      {
+        "text": {
+          "ko": "김치는 잘게 썰고 대파는 송송 썰어요."
+        }
+      },
+      {
+        "text": {
+          "ko": "팬에 식용유를 두르고 약한 불에서 대파를 볶아 향을 내요."
+        }
+      },
+      {
+        "text": {
+          "ko": "김치를 넣고 중간 불에서 3~4분 볶아요."
+        }
+      },
+      {
+        "text": {
+          "ko": "간장을 팬 가장자리에 둘러 살짝 눌린 뒤 섞어요."
+        }
+      },
+      {
+        "text": {
+          "ko": "밥을 넣고 주걱으로 풀어 가며 2~3분 볶아요."
+        }
+      },
+      {
+        "text": {
+          "ko": "불을 끄고 참기름을 둘러 섞어요."
+        }
+      }
+    ],
+    "tips": [
+      {
+        "ko": "갓 지은 밥보다 식은 밥이 덜 뭉쳐요."
+      },
+      {
+        "ko": "김치가 너무 시면 설탕을 조금 넣어요."
+      }
+    ],
+    "allergens": [
+      "soy",
+      "wheat",
+      "sesame",
+      "fish",
+      "crustacean"
+    ],
+    "sources": [],
+    "reviewed": false
+  },
+  {
+    "id": "kr-doenjang-guk",
+    "country": "kr",
+    "category": "kr-guk",
+    "name": {
+      "ko": "된장국",
+      "ja": "韓国味噌汁（テンジャンクッ）",
+      "native": "된장국",
+      "romanized": "doenjang-guk"
+    },
+    "difficulty": 1,
+    "requires": [],
+    "timeMinutes": 30,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": {
+          "ko": "물"
+        },
+        "amount": 700,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ko": "국물용 멸치"
+        },
+        "amount": 10,
+        "unit": "마리"
+      },
+      {
+        "name": {
+          "ko": "된장"
+        },
+        "amount": 1.5,
+        "unit": "큰술"
+      },
+      {
+        "name": {
+          "ko": "두부"
+        },
+        "amount": 0.5,
+        "unit": "모"
+      },
+      {
+        "name": {
+          "ko": "애호박"
+        },
+        "amount": 0.3,
+        "unit": "개"
+      },
+      {
+        "name": {
+          "ko": "대파"
+        },
+        "amount": 0.3,
+        "unit": "대"
+      },
+      {
+        "name": {
+          "ko": "다진 마늘"
+        },
+        "amount": 0.5,
+        "unit": "작은술"
+      }
+    ],
+    "steps": [
+      {
+        "text": {
+          "ko": "멸치는 머리와 내장을 떼고 마른 냄비에 1분 볶아 비린내를 날려요."
+        }
+      },
+      {
+        "text": {
+          "ko": "물을 붓고 10분 끓인 뒤 멸치를 건져요."
+        }
+      },
+      {
+        "text": {
+          "ko": "된장을 체에 걸러 풀어요."
+        }
+      },
+      {
+        "text": {
+          "ko": "애호박을 넣고 5분 끓여요."
+        }
+      },
+      {
+        "text": {
+          "ko": "두부, 다진 마늘, 대파를 넣고 3분 더 끓여요."
+        }
+      }
+    ],
+    "tips": [
+      {
+        "ko": "된장마다 짠맛이 달라요. 조금 적게 넣고 마지막에 맞춰요."
+      }
+    ],
+    "allergens": [
+      "soy",
+      "wheat",
+      "fish"
+    ],
+    "sources": [],
+    "reviewed": false
+  },
+  {
+    "id": "kr-kimchi-jjigae",
+    "country": "kr",
+    "category": "kr-guk",
+    "name": {
+      "ko": "김치찌개",
+      "ja": "キムチチゲ",
+      "native": "김치찌개",
+      "romanized": "kimchi-jjigae"
+    },
+    "difficulty": 2,
+    "requires": [
+      "kr-doenjang-guk"
+    ],
+    "timeMinutes": 40,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": {
+          "ko": "잘 익은 김치"
+        },
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ko": "돼지고기(앞다리 또는 목살)"
+        },
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ko": "두부"
+        },
+        "amount": 0.5,
+        "unit": "모"
+      },
+      {
+        "name": {
+          "ko": "대파"
+        },
+        "amount": 0.5,
+        "unit": "대"
+      },
+      {
+        "name": {
+          "ko": "고춧가루"
+        },
+        "amount": 1,
+        "unit": "작은술"
+      },
+      {
+        "name": {
+          "ko": "다진 마늘"
+        },
+        "amount": 1,
+        "unit": "작은술"
+      },
+      {
+        "name": {
+          "ko": "김치 국물"
+        },
+        "amount": 0.3,
+        "unit": "컵",
+        "optional": true
+      },
+      {
+        "name": {
+          "ko": "물"
+        },
+        "amount": 500,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      {
+        "text": {
+          "ko": "김치와 돼지고기는 한입 크기로, 두부는 도톰하게 썰어요."
+        }
+      },
+      {
+        "text": {
+          "ko": "냄비를 중간 불에 달궈 돼지고기를 겉이 하얘질 때까지 볶아요."
+        }
+      },
+      {
+        "text": {
+          "ko": "김치를 넣고 3분 함께 볶아요."
+        }
+      },
+      {
+        "text": {
+          "ko": "물과 김치 국물, 고춧가루, 다진 마늘을 넣고 끓여요."
+        }
+      },
+      {
+        "text": {
+          "ko": "끓으면 약한 불로 줄여 20분 끓여요."
+        }
+      },
+      {
+        "text": {
+          "ko": "두부와 대파를 넣고 5분 더 끓여요. 고기 속까지 익었는지 확인해요."
+        }
+      }
+    ],
+    "tips": [
+      {
+        "ko": "싱거우면 국간장이나 소금으로 맞춰요."
+      }
+    ],
+    "allergens": [
+      "soy",
+      "fish",
+      "crustacean"
+    ],
+    "sources": [],
+    "reviewed": false
+  },
+  {
+    "id": "kr-sigeumchi-namul",
+    "country": "kr",
+    "category": "kr-namul",
+    "name": {
+      "ko": "시금치나물",
+      "ja": "ほうれん草のナムル",
+      "native": "시금치나물",
+      "romanized": "sigeumchi-namul"
+    },
+    "difficulty": 1,
+    "requires": [],
+    "timeMinutes": 15,
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": {
+          "ko": "시금치"
+        },
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ko": "국간장"
+        },
+        "amount": 1,
+        "unit": "작은술"
+      },
+      {
+        "name": {
+          "ko": "다진 마늘"
+        },
+        "amount": 0.5,
+        "unit": "작은술"
+      },
+      {
+        "name": {
+          "ko": "다진 파"
+        },
+        "amount": 1,
+        "unit": "큰술"
+      },
+      {
+        "name": {
+          "ko": "참기름"
+        },
+        "amount": 1,
+        "unit": "큰술"
+      },
+      {
+        "name": {
+          "ko": "깨"
+        },
+        "amount": 1,
+        "unit": "작은술"
+      },
+      {
+        "name": {
+          "ko": "소금"
+        },
+        "amount": 1,
+        "unit": "작은술"
+      }
+    ],
+    "steps": [
+      {
+        "text": {
+          "ko": "시금치는 뿌리 끝을 다듬고 흙이 없게 여러 번 씻어요."
+        }
+      },
+      {
+        "text": {
+          "ko": "끓는 물에 소금을 넣고 30초~1분만 데쳐요."
+        }
+      },
+      {
+        "text": {
+          "ko": "바로 찬물에 헹구고 물기를 꼭 짜요."
+        }
+      },
+      {
+        "text": {
+          "ko": "먹기 좋게 가른 뒤 국간장, 마늘, 파를 넣고 조물조물 무쳐요."
+        }
+      },
+      {
+        "text": {
+          "ko": "참기름과 깨를 넣어 가볍게 섞어요."
+        }
+      }
+    ],
+    "tips": [
+      {
+        "ko": "물기를 덜 짜면 간이 싱거워져요."
+      }
+    ],
+    "allergens": [
+      "soy",
+      "wheat",
+      "sesame"
+    ],
+    "sources": [],
+    "reviewed": false
+  }
+]

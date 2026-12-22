@@ -1,0 +1,142 @@
+[
+  {
+    "id": "kr-bap",
+    "country": "kr",
+    "course": "meal",
+    "name": {
+      "ko": "밥",
+      "ja": "ご飯もの"
+    },
+    "order": 1
+  },
+  {
+    "id": "kr-myeon",
+    "country": "kr",
+    "course": "meal",
+    "name": {
+      "ko": "면",
+      "ja": "麺"
+    },
+    "order": 2
+  },
+  {
+    "id": "kr-guk",
+    "country": "kr",
+    "course": "meal",
+    "name": {
+      "ko": "국·찌개",
+      "ja": "スープ・チゲ"
+    },
+    "order": 3
+  },
+  {
+    "id": "kr-gui",
+    "country": "kr",
+    "course": "meal",
+    "name": {
+      "ko": "구이·볶음",
+      "ja": "焼き物・炒め物"
+    },
+    "order": 4
+  },
+  {
+    "id": "kr-namul",
+    "country": "kr",
+    "course": "starter",
+    "name": {
+      "ko": "나물·무침",
+      "ja": "ナムル・和え物"
+    },
+    "order": 5
+  },
+  {
+    "id": "kr-kimchi",
+    "country": "kr",
+    "course": "starter",
+    "name": {
+      "ko": "김치",
+      "ja": "キムチ"
+    },
+    "order": 6
+  },
+  {
+    "id": "kr-jeon",
+    "country": "kr",
+    "course": "starter",
+    "name": {
+      "ko": "전",
+      "ja": "チヂミ"
+    },
+    "order": 7
+  },
+  {
+    "id": "jp-gohan",
+    "country": "jp",
+    "course": "meal",
+    "name": {
+      "ko": "밥",
+      "ja": "ご飯もの"
+    },
+    "order": 1
+  },
+  {
+    "id": "jp-men",
+    "country": "jp",
+    "course": "meal",
+    "name": {
+      "ko": "면",
+      "ja": "麺"
+    },
+    "order": 2
+  },
+  {
+    "id": "jp-shiru",
+    "country": "jp",
+    "course": "meal",
+    "name": {
+      "ko": "국·전골",
+      "ja": "汁物・鍋"
+    },
+    "order": 3
+  },
+  {
+    "id": "jp-yaki",
+    "country": "jp",
+    "course": "meal",
+    "name": {
+      "ko": "구이·튀김",
+      "ja": "焼き物・揚げ物"
+    },
+    "order": 4
+  },
+  {
+    "id": "jp-aemono",
+    "country": "jp",
+    "course": "starter",
+    "name": {
+      "ko": "무침·오히타시",
+      "ja": "和え物・お浸し"
+    },
+    "order": 5
+  },
+  {
+    "id": "jp-tsukemono",
+    "country": "jp",
+    "course": "starter",
+    "name": {
+      "ko": "절임",
+      "ja": "漬物"
+    },
+    "order": 6
+  },
+  {
+    "id": "jp-tamago",
+    "country": "jp",
+    "course": "starter",
+    "name": {
+      "ko": "달걀 요리",
+      "ja": "卵料理"
+    },
+    "order": 7
+  }
+]
