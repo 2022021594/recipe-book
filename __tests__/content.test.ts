@@ -20,14 +20,34 @@ test('검사기가 없는 요리와 순환을 잡아낸다', () => {
   expect(findContentErrors(categories, [{ ...a, requires: ['kr-none'] }]).join()).toContain('kr-none');
 });
 
-test('날달걀·날생선 위험이 있는 요리는 뿌리에 두지 않는다', () => {
-  const roots = dishes.filter((d) => d.requires.length === 0);
-  expect(roots.filter((d) => d.allergens.includes('egg'))).toEqual([]);
+test('덜 익은 달걀·날생선 요리는 1·2단계에 두지 않는다', () => {
+  const early = dishes.filter((d) => d.difficulty <= 2 || d.requires.length === 0);
+  const risky = early.filter((d) => d.safety?.some((s) => s === 'undercooked-egg' || s === 'raw-fish'));
+  expect(risky.map((d) => d.id)).toEqual([]);
 });
 
-test('핵심 화면 마일스톤의 요리 10개, 나라마다 5개', () => {
-  expect(dishes.filter((d) => d.country === 'kr')).toHaveLength(5);
-  expect(dishes.filter((d) => d.country === 'jp')).toHaveLength(5);
+test('1.0 초안 요리 36개, 나라마다 18개', () => {
+  expect(dishes.filter((d) => d.country === 'kr')).toHaveLength(18);
+  expect(dishes.filter((d) => d.country === 'jp')).toHaveLength(18);
+});
+
+test('요리 이름·재료·순서·팁에 한국어와 일본어가 모두 있다', () => {
+  const missing: string[] = [];
+  for (const d of dishes) {
+    const texts = [d.name, ...d.ingredients.map((i) => i.name), ...d.steps.map((s) => s.text), ...(d.tips ?? [])];
+    texts.forEach((t, i) => {
+      if (!t.ko || !t.ja) missing.push(`${d.id}#${i}`);
+    });
+  }
+  expect(missing).toEqual([]);
+});
+
+test('소분류마다 단계가 1부터 이어진다', () => {
+  for (const d of dishes) {
+    const levels = d.requires.map((id) => dishes.find((o) => o.id === id)?.difficulty ?? 0);
+    if (d.requires.length === 0) expect([d.id, d.difficulty]).toEqual([d.id, 1]);
+    else expect([d.id, d.difficulty]).toEqual([d.id, Math.max(...levels) + 1]);
+  }
 });
 
 test('일본어 문구의 키와 자리표시자가 한국어와 같다', () => {

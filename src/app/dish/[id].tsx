@@ -9,6 +9,7 @@ import { dishById } from '@/content';
 import type { Dish } from '@/content/schema';
 import { isUnlocked, statusOf } from '@/domain/progress';
 import { localize } from '@/i18n';
+import { formatAmount } from '@/i18n/units';
 import { useStore } from '@/state/context';
 
 export default function DishScreen() {
@@ -95,6 +96,16 @@ function DishDetail({ dish }: { dish: Dish }) {
       )}
       {!!note && <Text style={muted}>{note}</Text>}
 
+      {!!dish.safety?.length && (
+        <Section title={t('safetyWarning')}>
+          {dish.safety.map((risk) => (
+            <Text key={risk} style={[styles.notice, text, { backgroundColor: colors.warning }]}>
+              {t(`safety.${risk}`)}
+            </Text>
+          ))}
+        </Section>
+      )}
+
       <Section title={t('allergens')}>
         <Text style={[styles.body, text]}>
           {dish.allergens.length
@@ -112,8 +123,7 @@ function DishDetail({ dish }: { dish: Dish }) {
               {ingredient.optional ? ` (${t('optional')})` : ''}
             </Text>
             <Text style={[styles.body, muted]}>
-              {ingredient.amount}
-              {ingredient.unit}
+              {formatAmount(ingredient.amount, ingredient.unit, language)}
             </Text>
           </View>
         ))}

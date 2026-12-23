@@ -39,7 +39,7 @@
   "allergen.nuts": "견과류",
   "allergen.sesame": "참깨",
   "sources": "참고 출처",
-  "draft": "검수 전 초안 레시피예요. 참고 자료와 아직 대조하지 않았어요.",
+  "draft": "검수 전 초안 레시피예요. 사람이 아직 확인하지 않았어요.",
   "recipeLanguageNote": "",
   "cooked": "만들었어요",
   "cookedDone": "기록했어요",
@@ -69,5 +69,9 @@
   "allergen.buckwheat": "메밀",
   "allergen.pork": "돼지고기",
   "allergen.chicken": "닭고기",
-  "allergen.beef": "쇠고기"
+  "allergen.beef": "쇠고기",
+  "safetyWarning": "주의할 점",
+  "safety.undercooked-egg": "달걀이 덜 익을 수 있어요. 어린이·임산부·노약자는 완전히 익혀 드세요.",
+  "safety.raw-fish": "날생선이 들어가요. 신선한 재료를 쓰고 바로 드세요.",
+  "safety.choking": "가시나 질긴 재료가 있어요. 어린이는 잘게 잘라 천천히 먹게 해 주세요."
 }

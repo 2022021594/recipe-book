@@ -39,7 +39,7 @@
   "allergen.nuts": "ナッツ類",
   "allergen.sesame": "ごま",
   "sources": "参考資料",
-  "draft": "確認前の下書きレシピです。参考資料との照合はまだです。",
+  "draft": "確認前の下書きレシピです。まだ人の目で確認していません。",
   "recipeLanguageNote": "レシピ本文は現在、韓国語のみです。",
   "cooked": "作りました",
   "cookedDone": "記録しました",
@@ -69,5 +69,9 @@
   "allergen.buckwheat": "そば",
   "allergen.pork": "豚肉",
   "allergen.chicken": "鶏肉",
-  "allergen.beef": "牛肉"
+  "allergen.beef": "牛肉",
+  "safetyWarning": "注意点",
+  "safety.undercooked-egg": "卵が半熟になることがあります。子ども・妊娠中の方・高齢の方は中まで火を通してください。",
+  "safety.raw-fish": "生の魚を使います。新鮮な材料を使い、すぐに食べてください。",
+  "safety.choking": "骨や噛み切りにくい材料があります。子どもには小さく切って、ゆっくり食べさせてください。"
 }
